@@ -12,7 +12,7 @@ las siguientes acciones:
  identificador y una contraseña.
 
 ## Proyecto
-[Imagen y explicacion de diagrama de clases](https://drive.google.com/file/d/1sV04-dRPilhbkm0-RBm0Sq2lzFpUh4GE/view?usp=sharing)
+[Imagen y explicacion de diagrama](https://drive.google.com/file/d/1sV04-dRPilhbkm0-RBm0Sq2lzFpUh4GE/view?usp=sharing)
 
 ## Guías
 El sistema necesita Java para correr, se puede descargar desde
